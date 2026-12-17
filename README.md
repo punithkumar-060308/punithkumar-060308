@@ -1,113 +1,34 @@
-<div align="center">
-
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · punithkumar-060308</sub></p>
-<h1>PUNITH KUMAR B S</h1>
-<h2>Full-stack engineer</h2>
-<p>I’m an AIML student at BMSCE passionate about building intelligent systems and solving real-world problems through code</p>
-<p><strong>● Building and sharing work in public</strong></p>
-
-<p><a href="https://github.com/punithkumar-060308">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/236218573?u=b24a34b9ef9e785e6cc4f40cb583a547d8754d7c&amp;v=4" width="180" alt="PUNITH KUMAR B S GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
-
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · HTML</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>22 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>201 contributions · 54 active days</p></td>
-</tr>
-</table>
-
-<p><sub>I’m an AIML student at BMSCE passionate about building intelligent systems and solving real-world problems through code</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>22</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>201</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>9</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4" />
-  <img src="https://www.gitskins.com/api/section/stats?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4" />
-</picture>
+<p>
+  <a href="https://punithkumar.xyz">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=punithkumar-060308&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=punithkumar-060308&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4&amp;mode=light" alt="punithkumar-060308 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-<h2>Selected works</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4" />
-  <img src="https://www.gitskins.com/api/section/projects?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/acm-bmsce/BMSCE-ACM-STUDENT-CHAPTER-WEBSITE">BMSCE-ACM-STUDENT-CHAPTER-WEBSITE</a></h3>
-<p>Official website of BMSCE ACM Student Chapter featuring events, team, achievements, blogs, and community initiatives.</p>
-<p><sub>JavaScript · ⭐ 0 · 🍴 1</sub></p>
-<p><a href="https://github.com/acm-bmsce/BMSCE-ACM-STUDENT-CHAPTER-WEBSITE">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4" />
-  <img src="https://www.gitskins.com/api/section/stack?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4" />
-</picture>
+<p>
+  <a href="https://punithkumar.xyz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="punithkumar.xyz" height="32"></picture></a>
+  <a href="https://github.com/punithkumar-060308"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@punithkumar-060308" height="32"></picture></a>
+  <a href="https://github.com/punithkumar-060308/TechVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=TechVerse&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=TechVerse&amp;mode=light" alt="TechVerse" height="32"></picture></a>
+  <a href="https://github.com/punithkumar-060308?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=punithkumar-060308&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>33% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>33% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>9% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>9% of public code</sub></td>
-</tr>
-</table>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=punithkumar-060308&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=punithkumar-060308&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-<!-- <h2>Consistency signal</h2>
+<p>
+  <a href="https://github.com/punithkumar-060308/TechVerse"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=0&amp;r=TechVerse&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=0&amp;r=TechVerse&amp;mode=light" alt="TechVerse" width="49%"></picture></a>&nbsp;<a href="https://github.com/punithkumar-060308/dummy-"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=1&amp;r=dummy-&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=1&amp;r=dummy-&amp;mode=light" alt="dummy-" width="49%"></picture></a>
+</p>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4&year=2026" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=punithkumar-060308&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F236218573%3Fu%3Db24a34b9ef9e785e6cc4f40cb583a547d8754d7c%26v%3D4&year=2026" />
-</picture>
-</p> -->
+<p>
+  <a href="https://github.com/punithkumar-060308/Library-Management-System"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=2&amp;r=Library-Management-System&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=2&amp;r=Library-Management-System&amp;mode=light" alt="Library-Management-System" width="49%"></picture></a>&nbsp;<a href="https://github.com/punithkumar-060308/METROFLOW"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=3&amp;r=METROFLOW&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=punithkumar-060308&amp;skin=blueprint-cad&amp;i=3&amp;r=METROFLOW&amp;mode=light" alt="METROFLOW" width="49%"></picture></a>
+</p>
 
-<hr />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=punithkumar-060308&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=punithkumar-060308&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/punithkumar-060308">GitHub</a></td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/punithkumar-060308"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=punithkumar-060308&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=punithkumar-060308&amp;skin=blueprint-cad&amp;mode=light" alt="punithkumar-060308's contribution space shooter" width="100%"></picture></a>
+</p>
 
-<p align="center"><sub>PUNITH KUMAR B S · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=punithkumar-060308">GitSkins</a></sub>
